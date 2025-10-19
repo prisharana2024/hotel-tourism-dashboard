@@ -1,0 +1,309 @@
+state,city,year,tourist_type,visits,temp_c,humidity,weather_desc,wind_speed,avg_price,hotel_count,avg_star,price_source
+A&N Island,,2021,DTV,1.262,,,,,,,,
+A&N Island,,2021,FTV,0.045,,,,,,,,
+A&N Island,,2022,DTV,2.351,,,,,,,,
+A&N Island,,2022,FTV,0.017,,,,,,,,
+Andhra Pradesh,,2021,DTV,932.776,,,,,,,,
+Andhra Pradesh,,2021,FTV,1.658,,,,,,,,
+Andhra Pradesh,,2022,DTV,1927.67,,,,,,,,
+Andhra Pradesh,,2022,FTV,0.276,,,,,,,,
+Arunachal Pradesh,,2021,DTV,1.029,,,,,,,,
+Arunachal Pradesh,,2021,FTV,0.011,,,,,,,,
+Arunachal Pradesh,,2022,DTV,2.224,,,,,,,,
+Arunachal Pradesh,,2022,FTV,0.002,,,,,,,,
+Assam,Guwahati,2021,DTV,14.092,28.95,79.0,Mist,2.57,4700.0,10.0,2.2,inferred
+Assam,Kaziranga,2021,DTV,14.092,28.95,79.0,,2.57,2000.0,3.0,0.3333333333333333,inferred
+Assam,Guwahati,2021,FTV,0.09,28.95,79.0,Mist,2.57,4700.0,10.0,2.2,inferred
+Assam,Kaziranga,2021,FTV,0.09,28.95,79.0,,2.57,2000.0,3.0,0.3333333333333333,inferred
+Assam,Guwahati,2022,DTV,83.82,28.95,79.0,Mist,2.57,4700.0,10.0,2.2,inferred
+Assam,Kaziranga,2022,DTV,83.82,28.95,79.0,,2.57,2000.0,3.0,0.3333333333333333,inferred
+Assam,Guwahati,2022,FTV,0.005,28.95,79.0,Mist,2.57,4700.0,10.0,2.2,inferred
+Assam,Kaziranga,2022,FTV,0.005,28.95,79.0,,2.57,2000.0,3.0,0.3333333333333333,inferred
+Bihar,Bodh Gaya,2021,DTV,25.012,24.94,83.0,Mist,0.0,2000.0,3.0,0.6666666666666666,inferred
+Bihar,Bodh Gaya,2021,FTV,0.868,24.94,83.0,Mist,0.0,2000.0,3.0,0.6666666666666666,inferred
+Bihar,Bodh Gaya,2022,DTV,253.304,24.94,83.0,Mist,0.0,2000.0,3.0,0.6666666666666666,inferred
+Bihar,Bodh Gaya,2022,FTV,0.01,24.94,83.0,Mist,0.0,2000.0,3.0,0.6666666666666666,inferred
+Chandigarh,Chandigarh,2021,DTV,2.288,23.52,55.0,Clear Sky,1.19,,,,
+Chandigarh,Chandigarh,2021,FTV,0.284,23.52,55.0,Clear Sky,1.19,,,,
+Chandigarh,Chandigarh,2022,DTV,30.272,23.52,55.0,Clear Sky,1.19,,,,
+Chandigarh,Chandigarh,2022,FTV,0.055,23.52,55.0,Clear Sky,1.19,,,,
+Chhattisgarh,Raipur,2021,DTV,47.474,26.08,73.0,Mist,2.06,3111.1111111111113,9.0,1.5555555555555556,inferred
+Chhattisgarh,Raipur,2021,FTV,0.002,26.08,73.0,Mist,2.06,3111.1111111111113,9.0,1.5555555555555556,inferred
+Chhattisgarh,Raipur,2022,DTV,236.363,26.08,73.0,Mist,2.06,3111.1111111111113,9.0,1.5555555555555556,inferred
+Chhattisgarh,Raipur,2022,FTV,0.0,26.08,73.0,Mist,2.06,3111.1111111111113,9.0,1.5555555555555556,inferred
+Delhi ,Delhi,2021,DTV,106.425,25.05,65.0,Haze,2.06,,,,
+Delhi ,Delhi,2021,FTV,8.157,25.05,65.0,Haze,2.06,,,,
+Delhi ,Delhi,2022,DTV,271.862,25.05,65.0,Haze,2.06,,,,
+Delhi ,Delhi,2022,FTV,1.002,25.05,65.0,Haze,2.06,,,,
+Goa,Goa,2021,DTV,33.081,28.21,58.0,Few Clouds,2.54,3029.5454545454545,220.0,1.0909090909090908,inferred
+Goa,Goa,2021,FTV,1.748,28.21,58.0,Few Clouds,2.54,3029.5454545454545,220.0,1.0909090909090908,inferred
+Goa,Goa,2022,DTV,70.12,28.21,58.0,Few Clouds,2.54,3029.5454545454545,220.0,1.0909090909090908,inferred
+Goa,Goa,2022,FTV,0.221,28.21,58.0,Few Clouds,2.54,3029.5454545454545,220.0,1.0909090909090908,inferred
+Gujarat,Ahmedabad,2021,DTV,245.252,26.02,44.0,Smoke,2.06,3177.4193548387098,62.0,1.3870967741935485,inferred
+Gujarat,Dwarka,2021,DTV,245.252,27.79,58.0,Clear Sky,5.22,2166.6666666666665,3.0,1.3333333333333333,inferred
+Gujarat,Saputara,2021,DTV,245.252,24.47,49.0,Clear Sky,2.94,,,,
+Gujarat,Somnath,2021,DTV,245.252,26.25,54.6,,2.7640000000000002,2000.0,3.0,0.0,inferred
+Gujarat,Surat,2021,DTV,245.252,26.99,61.0,Mist,1.54,2863.6363636363635,11.0,1.6363636363636365,inferred
+Gujarat,Vadodara,2021,DTV,245.252,25.98,61.0,Haze,2.06,2772.7272727272725,11.0,1.2727272727272727,inferred
+Gujarat,Ahmedabad,2021,FTV,17.772,26.02,44.0,Smoke,2.06,3177.4193548387098,62.0,1.3870967741935485,inferred
+Gujarat,Dwarka,2021,FTV,17.772,27.79,58.0,Clear Sky,5.22,2166.6666666666665,3.0,1.3333333333333333,inferred
+Gujarat,Saputara,2021,FTV,17.772,24.47,49.0,Clear Sky,2.94,,,,
+Gujarat,Somnath,2021,FTV,17.772,26.25,54.6,,2.7640000000000002,2000.0,3.0,0.0,inferred
+Gujarat,Surat,2021,FTV,17.772,26.99,61.0,Mist,1.54,2863.6363636363635,11.0,1.6363636363636365,inferred
+Gujarat,Vadodara,2021,FTV,17.772,25.98,61.0,Haze,2.06,2772.7272727272725,11.0,1.2727272727272727,inferred
+Gujarat,Ahmedabad,2022,DTV,1358.113,26.02,44.0,Smoke,2.06,3177.4193548387098,62.0,1.3870967741935485,inferred
+Gujarat,Dwarka,2022,DTV,1358.113,27.79,58.0,Clear Sky,5.22,2166.6666666666665,3.0,1.3333333333333333,inferred
+Gujarat,Saputara,2022,DTV,1358.113,24.47,49.0,Clear Sky,2.94,,,,
+Gujarat,Somnath,2022,DTV,1358.113,26.25,54.6,,2.7640000000000002,2000.0,3.0,0.0,inferred
+Gujarat,Surat,2022,DTV,1358.113,26.99,61.0,Mist,1.54,2863.6363636363635,11.0,1.6363636363636365,inferred
+Gujarat,Vadodara,2022,DTV,1358.113,25.98,61.0,Haze,2.06,2772.7272727272725,11.0,1.2727272727272727,inferred
+Gujarat,Ahmedabad,2022,FTV,0.113,26.02,44.0,Smoke,2.06,3177.4193548387098,62.0,1.3870967741935485,inferred
+Gujarat,Dwarka,2022,FTV,0.113,27.79,58.0,Clear Sky,5.22,2166.6666666666665,3.0,1.3333333333333333,inferred
+Gujarat,Saputara,2022,FTV,0.113,24.47,49.0,Clear Sky,2.94,,,,
+Gujarat,Somnath,2022,FTV,0.113,26.25,54.6,,2.7640000000000002,2000.0,3.0,0.0,inferred
+Gujarat,Surat,2022,FTV,0.113,26.99,61.0,Mist,1.54,2863.6363636363635,11.0,1.6363636363636365,inferred
+Gujarat,Vadodara,2022,FTV,0.113,25.98,61.0,Haze,2.06,2772.7272727272725,11.0,1.2727272727272727,inferred
+Haryana,,2021,DTV,20.255,,,,,,,,
+Haryana,,2021,FTV,0.024,,,,,,,,
+Haryana,,2022,DTV,21.085,,,,,,,,
+Haryana,,2022,FTV,0.046,,,,,,,,
+Himachal Pradesh,Dharamsala,2021,DTV,56.323,16.85,48.0,Clear Sky,1.97,,,,
+Himachal Pradesh,Kullu,2021,DTV,56.323,15.02,36.0,Clear Sky,2.11,2307.6923076923076,13.0,0.7692307692307693,inferred
+Himachal Pradesh,Manali,2021,DTV,56.323,29.22,84.0,Few Clouds,0.45,3221.4285714285716,70.0,1.5714285714285714,inferred
+Himachal Pradesh,Shimla,2021,DTV,56.323,14.65,56.0,Clear Sky,0.55,3257.1428571428573,35.0,1.5714285714285714,inferred
+Himachal Pradesh,Dharamsala,2021,FTV,0.293,16.85,48.0,Clear Sky,1.97,,,,
+Himachal Pradesh,Kullu,2021,FTV,0.293,15.02,36.0,Clear Sky,2.11,2307.6923076923076,13.0,0.7692307692307693,inferred
+Himachal Pradesh,Manali,2021,FTV,0.293,29.22,84.0,Few Clouds,0.45,3221.4285714285716,70.0,1.5714285714285714,inferred
+Himachal Pradesh,Shimla,2021,FTV,0.293,14.65,56.0,Clear Sky,0.55,3257.1428571428573,35.0,1.5714285714285714,inferred
+Himachal Pradesh,Dharamsala,2022,DTV,150.709,16.85,48.0,Clear Sky,1.97,,,,
+Himachal Pradesh,Kullu,2022,DTV,150.709,15.02,36.0,Clear Sky,2.11,2307.6923076923076,13.0,0.7692307692307693,inferred
+Himachal Pradesh,Manali,2022,DTV,150.709,29.22,84.0,Few Clouds,0.45,3221.4285714285716,70.0,1.5714285714285714,inferred
+Himachal Pradesh,Shimla,2022,DTV,150.709,14.65,56.0,Clear Sky,0.55,3257.1428571428573,35.0,1.5714285714285714,inferred
+Himachal Pradesh,Dharamsala,2022,FTV,0.049,16.85,48.0,Clear Sky,1.97,,,,
+Himachal Pradesh,Kullu,2022,FTV,0.049,15.02,36.0,Clear Sky,2.11,2307.6923076923076,13.0,0.7692307692307693,inferred
+Himachal Pradesh,Manali,2022,FTV,0.049,29.22,84.0,Few Clouds,0.45,3221.4285714285716,70.0,1.5714285714285714,inferred
+Himachal Pradesh,Shimla,2022,FTV,0.049,14.65,56.0,Clear Sky,0.55,3257.1428571428573,35.0,1.5714285714285714,inferred
+Jammu & Kashmir,Gulmarg,2021,DTV,113.149,11.82,45.0,Clear Sky,1.79,,,,
+Jammu & Kashmir,Gulmarg,2021,FTV,0.2,11.82,45.0,Clear Sky,1.79,,,,
+Jammu & Kashmir,Gulmarg,2022,DTV,184.993,11.82,45.0,Clear Sky,1.79,,,,
+Jammu & Kashmir,Gulmarg,2022,FTV,0.017,11.82,45.0,Clear Sky,1.79,,,,
+Jharkhand,Jamshedpur,2021,DTV,33.836,26.9,69.0,Haze,0.0,5000.0,6.0,2.0,inferred
+Jharkhand,Ranchi,2021,DTV,33.836,25.06,69.0,Haze,2.57,3850.0,10.0,1.6,inferred
+Jharkhand,Jamshedpur,2021,FTV,1.923,26.9,69.0,Haze,0.0,5000.0,6.0,2.0,inferred
+Jharkhand,Ranchi,2021,FTV,1.923,25.06,69.0,Haze,2.57,3850.0,10.0,1.6,inferred
+Jharkhand,Jamshedpur,2022,DTV,382.844,26.9,69.0,Haze,0.0,5000.0,6.0,2.0,inferred
+Jharkhand,Ranchi,2022,DTV,382.844,25.06,69.0,Haze,2.57,3850.0,10.0,1.6,inferred
+Jharkhand,Jamshedpur,2022,FTV,0.016,26.9,69.0,Haze,0.0,5000.0,6.0,2.0,inferred
+Jharkhand,Ranchi,2022,FTV,0.016,25.06,69.0,Haze,2.57,3850.0,10.0,1.6,inferred
+Karnataka,Bangalore,2021,DTV,813.337,24.49,73.0,Scattered Clouds,8.94,3367.6470588235293,170.0,1.4764705882352942,inferred
+Karnataka,Gokarna,2021,DTV,813.337,28.56,61.0,Clear Sky,3.39,2000.0,1.0,1.0,inferred
+Karnataka,Hampi,2021,DTV,813.337,26.26,71.0,Few Clouds,4.12,3250.0,2.0,1.5,inferred
+Karnataka,Mysore,2021,DTV,813.337,23.0,78.0,Scattered Clouds,2.57,3968.75,32.0,1.9375,inferred
+Karnataka,Bangalore,2021,FTV,1.285,24.49,73.0,Scattered Clouds,8.94,3367.6470588235293,170.0,1.4764705882352942,inferred
+Karnataka,Gokarna,2021,FTV,1.285,28.56,61.0,Clear Sky,3.39,2000.0,1.0,1.0,inferred
+Karnataka,Hampi,2021,FTV,1.285,26.26,71.0,Few Clouds,4.12,3250.0,2.0,1.5,inferred
+Karnataka,Mysore,2021,FTV,1.285,23.0,78.0,Scattered Clouds,2.57,3968.75,32.0,1.9375,inferred
+Karnataka,Bangalore,2022,DTV,1824.132,24.49,73.0,Scattered Clouds,8.94,3367.6470588235293,170.0,1.4764705882352942,inferred
+Karnataka,Gokarna,2022,DTV,1824.132,28.56,61.0,Clear Sky,3.39,2000.0,1.0,1.0,inferred
+Karnataka,Hampi,2022,DTV,1824.132,26.26,71.0,Few Clouds,4.12,3250.0,2.0,1.5,inferred
+Karnataka,Mysore,2022,DTV,1824.132,23.0,78.0,Scattered Clouds,2.57,3968.75,32.0,1.9375,inferred
+Karnataka,Bangalore,2022,FTV,0.725,24.49,73.0,Scattered Clouds,8.94,3367.6470588235293,170.0,1.4764705882352942,inferred
+Karnataka,Gokarna,2022,FTV,0.725,28.56,61.0,Clear Sky,3.39,2000.0,1.0,1.0,inferred
+Karnataka,Hampi,2022,FTV,0.725,26.26,71.0,Few Clouds,4.12,3250.0,2.0,1.5,inferred
+Karnataka,Mysore,2022,FTV,0.725,23.0,78.0,Scattered Clouds,2.57,3968.75,32.0,1.9375,inferred
+Kerala,Alappuzha,2021,DTV,75.376,27.57,81.0,Overcast Clouds,2.26,,,,
+Kerala,Kochi,2021,DTV,75.376,27.73,78.0,Overcast Clouds,1.34,,,,
+Kerala,Munnar,2021,DTV,75.376,17.18,91.0,Overcast Clouds,0.99,4256.410256410257,39.0,1.9487179487179487,inferred
+Kerala,Trivandrum,2021,DTV,75.376,27.99,83.0,Mist,1.54,,,,
+Kerala,Varkala,2021,DTV,75.376,27.89,78.0,Broken Clouds,2.19,2785.714285714286,7.0,1.2857142857142858,inferred
+Kerala,Alappuzha,2021,FTV,3.455,27.57,81.0,Overcast Clouds,2.26,,,,
+Kerala,Kochi,2021,FTV,3.455,27.73,78.0,Overcast Clouds,1.34,,,,
+Kerala,Munnar,2021,FTV,3.455,17.18,91.0,Overcast Clouds,0.99,4256.410256410257,39.0,1.9487179487179487,inferred
+Kerala,Trivandrum,2021,FTV,3.455,27.99,83.0,Mist,1.54,,,,
+Kerala,Varkala,2021,FTV,3.455,27.89,78.0,Broken Clouds,2.19,2785.714285714286,7.0,1.2857142857142858,inferred
+Kerala,Alappuzha,2022,DTV,188.674,27.57,81.0,Overcast Clouds,2.26,,,,
+Kerala,Kochi,2022,DTV,188.674,27.73,78.0,Overcast Clouds,1.34,,,,
+Kerala,Munnar,2022,DTV,188.674,17.18,91.0,Overcast Clouds,0.99,4256.410256410257,39.0,1.9487179487179487,inferred
+Kerala,Trivandrum,2022,DTV,188.674,27.99,83.0,Mist,1.54,,,,
+Kerala,Varkala,2022,DTV,188.674,27.89,78.0,Broken Clouds,2.19,2785.714285714286,7.0,1.2857142857142858,inferred
+Kerala,Alappuzha,2022,FTV,0.605,27.57,81.0,Overcast Clouds,2.26,,,,
+Kerala,Kochi,2022,FTV,0.605,27.73,78.0,Overcast Clouds,1.34,,,,
+Kerala,Munnar,2022,FTV,0.605,17.18,91.0,Overcast Clouds,0.99,4256.410256410257,39.0,1.9487179487179487,inferred
+Kerala,Trivandrum,2022,FTV,0.605,27.99,83.0,Mist,1.54,,,,
+Kerala,Varkala,2022,FTV,0.605,27.89,78.0,Broken Clouds,2.19,2785.714285714286,7.0,1.2857142857142858,inferred
+Ladakh,Leh,2021,DTV,3.03,3.31,32.0,Clear Sky,1.19,,,,
+Ladakh,Leh,2021,FTV,0.213,3.31,32.0,Clear Sky,1.19,,,,
+Ladakh,Leh,2022,DTV,5.101,3.31,32.0,Clear Sky,1.19,,,,
+Ladakh,Leh,2022,FTV,0.011,3.31,32.0,Clear Sky,1.19,,,,
+Lakshadweep,Agatti,2021,DTV,0.135,,,,,,,,
+Lakshadweep,Agatti,2021,FTV,0.001,,,,,,,,
+Lakshadweep,Agatti,2022,DTV,0.228,,,,,,,,
+Lakshadweep,Agatti,2022,FTV,0.0,,,,,,,,
+Madhya Pradesh,Bandhavgarh,2021,DTV,255.541,25.203333333333333,63.0,,1.7000000000000002,4562.5,8.0,2.625,inferred
+Madhya Pradesh,Bhopal,2021,DTV,255.541,24.13,60.0,Haze,1.03,2925.0,20.0,1.5,inferred
+Madhya Pradesh,Gwalior,2021,DTV,255.541,26.43,42.0,Clear Sky,0.89,2062.5,8.0,0.5,inferred
+Madhya Pradesh,Indore,2021,DTV,255.541,25.1,61.0,Haze,3.09,3913.0434782608695,23.0,1.826086956521739,inferred
+Madhya Pradesh,Jabalpur,2021,DTV,255.541,24.47,73.0,Haze,2.06,3000.0,15.0,1.4,inferred
+Madhya Pradesh,Kanha,2021,DTV,255.541,25.04,73.0,Clear Sky,1.59,4000.0,3.0,1.6666666666666667,inferred
+Madhya Pradesh,Khajuraho,2021,DTV,255.541,26.05,69.0,Haze,1.54,2000.0,4.0,0.25,inferred
+Madhya Pradesh,Bandhavgarh,2021,FTV,2.045,25.203333333333333,63.0,,1.7000000000000002,4562.5,8.0,2.625,inferred
+Madhya Pradesh,Bhopal,2021,FTV,2.045,24.13,60.0,Haze,1.03,2925.0,20.0,1.5,inferred
+Madhya Pradesh,Gwalior,2021,FTV,2.045,26.43,42.0,Clear Sky,0.89,2062.5,8.0,0.5,inferred
+Madhya Pradesh,Indore,2021,FTV,2.045,25.1,61.0,Haze,3.09,3913.0434782608695,23.0,1.826086956521739,inferred
+Madhya Pradesh,Jabalpur,2021,FTV,2.045,24.47,73.0,Haze,2.06,3000.0,15.0,1.4,inferred
+Madhya Pradesh,Kanha,2021,FTV,2.045,25.04,73.0,Clear Sky,1.59,4000.0,3.0,1.6666666666666667,inferred
+Madhya Pradesh,Khajuraho,2021,FTV,2.045,26.05,69.0,Haze,1.54,2000.0,4.0,0.25,inferred
+Madhya Pradesh,Bandhavgarh,2022,DTV,358.488,25.203333333333333,63.0,,1.7000000000000002,4562.5,8.0,2.625,inferred
+Madhya Pradesh,Bhopal,2022,DTV,358.488,24.13,60.0,Haze,1.03,2925.0,20.0,1.5,inferred
+Madhya Pradesh,Gwalior,2022,DTV,358.488,26.43,42.0,Clear Sky,0.89,2062.5,8.0,0.5,inferred
+Madhya Pradesh,Indore,2022,DTV,358.488,25.1,61.0,Haze,3.09,3913.0434782608695,23.0,1.826086956521739,inferred
+Madhya Pradesh,Jabalpur,2022,DTV,358.488,24.47,73.0,Haze,2.06,3000.0,15.0,1.4,inferred
+Madhya Pradesh,Kanha,2022,DTV,358.488,25.04,73.0,Clear Sky,1.59,4000.0,3.0,1.6666666666666667,inferred
+Madhya Pradesh,Khajuraho,2022,DTV,358.488,26.05,69.0,Haze,1.54,2000.0,4.0,0.25,inferred
+Madhya Pradesh,Bandhavgarh,2022,FTV,0.416,25.203333333333333,63.0,,1.7000000000000002,4562.5,8.0,2.625,inferred
+Madhya Pradesh,Bhopal,2022,FTV,0.416,24.13,60.0,Haze,1.03,2925.0,20.0,1.5,inferred
+Madhya Pradesh,Gwalior,2022,FTV,0.416,26.43,42.0,Clear Sky,0.89,2062.5,8.0,0.5,inferred
+Madhya Pradesh,Indore,2022,FTV,0.416,25.1,61.0,Haze,3.09,3913.0434782608695,23.0,1.826086956521739,inferred
+Madhya Pradesh,Jabalpur,2022,FTV,0.416,24.47,73.0,Haze,2.06,3000.0,15.0,1.4,inferred
+Madhya Pradesh,Kanha,2022,FTV,0.416,25.04,73.0,Clear Sky,1.59,4000.0,3.0,1.6666666666666667,inferred
+Madhya Pradesh,Khajuraho,2022,FTV,0.416,26.05,69.0,Haze,1.54,2000.0,4.0,0.25,inferred
+Maharashtra,Mumbai,2021,DTV,435.692,29.99,51.0,Smoke,2.06,3938.4615384615386,65.0,1.7384615384615385,inferred
+Maharashtra,Nagpur,2021,DTV,435.692,27.01,74.0,Haze,1.03,2833.3333333333335,12.0,1.0833333333333333,inferred
+Maharashtra,Pune,2021,DTV,435.692,25.22,58.0,Clear Sky,3.03,3500.0,71.0,1.6338028169014085,inferred
+Maharashtra,Mumbai,2021,FTV,15.116,29.99,51.0,Smoke,2.06,3938.4615384615386,65.0,1.7384615384615385,inferred
+Maharashtra,Nagpur,2021,FTV,15.116,27.01,74.0,Haze,1.03,2833.3333333333335,12.0,1.0833333333333333,inferred
+Maharashtra,Pune,2021,FTV,15.116,25.22,58.0,Clear Sky,3.03,3500.0,71.0,1.6338028169014085,inferred
+Maharashtra,Mumbai,2022,DTV,1112.976,29.99,51.0,Smoke,2.06,3938.4615384615386,65.0,1.7384615384615385,inferred
+Maharashtra,Nagpur,2022,DTV,1112.976,27.01,74.0,Haze,1.03,2833.3333333333335,12.0,1.0833333333333333,inferred
+Maharashtra,Pune,2022,DTV,1112.976,25.22,58.0,Clear Sky,3.03,3500.0,71.0,1.6338028169014085,inferred
+Maharashtra,Mumbai,2022,FTV,1.856,29.99,51.0,Smoke,2.06,3938.4615384615386,65.0,1.7384615384615385,inferred
+Maharashtra,Nagpur,2022,FTV,1.856,27.01,74.0,Haze,1.03,2833.3333333333335,12.0,1.0833333333333333,inferred
+Maharashtra,Pune,2022,FTV,1.856,25.22,58.0,Clear Sky,3.03,3500.0,71.0,1.6338028169014085,inferred
+Manipur,Imphal,2021,DTV,0.494,26.95,83.0,Mist,1.54,,,,
+Manipur,Imphal,2021,FTV,0.039,26.95,83.0,Mist,1.54,,,,
+Manipur,Imphal,2022,DTV,1.395,26.95,83.0,Mist,1.54,,,,
+Manipur,Imphal,2022,FTV,0.006,26.95,83.0,Mist,1.54,,,,
+Meghalaya,Shillong,2021,DTV,1.544,20.02,78.0,Mist,1.03,3571.4285714285716,7.0,1.5714285714285714,inferred
+Meghalaya,Shillong,2021,FTV,0.078,20.02,78.0,Mist,1.03,3571.4285714285716,7.0,1.5714285714285714,inferred
+Meghalaya,Shillong,2022,DTV,9.371,20.02,78.0,Mist,1.03,3571.4285714285716,7.0,1.5714285714285714,inferred
+Meghalaya,Shillong,2022,FTV,0.004,20.02,78.0,Mist,1.03,3571.4285714285716,7.0,1.5714285714285714,inferred
+Mizoram,Aizawl,2021,DTV,0.872,23.89,78.0,Mist,1.03,2000.0,4.0,0.0,inferred
+Mizoram,Aizawl,2021,FTV,0.026,23.89,78.0,Mist,1.03,2000.0,4.0,0.0,inferred
+Mizoram,Aizawl,2022,DTV,2.184,23.89,78.0,Mist,1.03,2000.0,4.0,0.0,inferred
+Mizoram,Aizawl,2022,FTV,0.002,23.89,78.0,Mist,1.03,2000.0,4.0,0.0,inferred
+Nagaland,,2021,DTV,0.24,,,,,,,,
+Nagaland,,2021,FTV,0.029,,,,,,,,
+Nagaland,,2022,DTV,0.974,,,,,,,,
+Nagaland,,2022,FTV,0.003,,,,,,,,
+Odisha,Bhubaneswar,2021,DTV,37.422,29.12,74.0,Haze,1.54,,,,
+Odisha,Konark,2021,DTV,37.422,28.08,66.0,Scattered Clouds,4.42,,,,
+Odisha,Puri,2021,DTV,37.422,27.99,65.0,Scattered Clouds,4.24,,,,
+Odisha,Bhubaneswar,2021,FTV,0.221,29.12,74.0,Haze,1.54,,,,
+Odisha,Konark,2021,FTV,0.221,28.08,66.0,Scattered Clouds,4.42,,,,
+Odisha,Puri,2021,FTV,0.221,27.99,65.0,Scattered Clouds,4.24,,,,
+Odisha,Bhubaneswar,2022,DTV,78.679,29.12,74.0,Haze,1.54,,,,
+Odisha,Konark,2022,DTV,78.679,28.08,66.0,Scattered Clouds,4.42,,,,
+Odisha,Puri,2022,DTV,78.679,27.99,65.0,Scattered Clouds,4.24,,,,
+Odisha,Bhubaneswar,2022,FTV,0.023,29.12,74.0,Haze,1.54,,,,
+Odisha,Konark,2022,FTV,0.023,28.08,66.0,Scattered Clouds,4.42,,,,
+Odisha,Puri,2022,FTV,0.023,27.99,65.0,Scattered Clouds,4.24,,,,
+Puducherry,Pondicherry,2021,DTV,12.532,29.73,67.0,Broken Clouds,3.11,,,,
+Puducherry,Pondicherry,2021,FTV,0.009,29.73,67.0,Broken Clouds,3.11,,,,
+Puducherry,Pondicherry,2022,DTV,17.605,29.73,67.0,Broken Clouds,3.11,,,,
+Puducherry,Pondicherry,2022,FTV,0.003,29.73,67.0,Broken Clouds,3.11,,,,
+Punjab,Amritsar,2021,DTV,266.404,22.97,73.0,Mist,0.51,3111.1111111111113,18.0,1.7777777777777777,inferred
+Punjab,Amritsar,2021,FTV,3.295,22.97,73.0,Mist,0.51,3111.1111111111113,18.0,1.7777777777777777,inferred
+Punjab,Amritsar,2022,DTV,260.894,22.97,73.0,Mist,0.51,3111.1111111111113,18.0,1.7777777777777777,inferred
+Punjab,Amritsar,2022,FTV,3.081,22.97,73.0,Mist,0.51,3111.1111111111113,18.0,1.7777777777777777,inferred
+Rajasthan,Ajmer,2021,DTV,219.887,25.96,28.0,Clear Sky,0.95,3040.0,25.0,1.2,inferred
+Rajasthan,Jaipur,2021,DTV,219.887,24.62,50.0,Haze,1.54,4150.0,70.0,1.7714285714285714,inferred
+Rajasthan,Jodhpur,2021,DTV,219.887,27.47,30.0,Clear Sky,1.3,2521.7391304347825,23.0,1.0434782608695652,inferred
+Rajasthan,Mount Abu,2021,DTV,219.887,26.83,32.0,Clear Sky,0.41,2653.846153846154,13.0,1.3076923076923077,inferred
+Rajasthan,Pushkar,2021,DTV,219.887,26.34,28.0,Clear Sky,0.84,3250.0,12.0,1.75,inferred
+Rajasthan,Udaipur,2021,DTV,219.887,21.5,36.0,Clear Sky,1.4,3431.818181818182,44.0,1.6363636363636365,inferred
+Rajasthan,Ajmer,2021,FTV,3.967,25.96,28.0,Clear Sky,0.95,3040.0,25.0,1.2,inferred
+Rajasthan,Jaipur,2021,FTV,3.967,24.62,50.0,Haze,1.54,4150.0,70.0,1.7714285714285714,inferred
+Rajasthan,Jodhpur,2021,FTV,3.967,27.47,30.0,Clear Sky,1.3,2521.7391304347825,23.0,1.0434782608695652,inferred
+Rajasthan,Mount Abu,2021,FTV,3.967,26.83,32.0,Clear Sky,0.41,2653.846153846154,13.0,1.3076923076923077,inferred
+Rajasthan,Pushkar,2021,FTV,3.967,26.34,28.0,Clear Sky,0.84,3250.0,12.0,1.75,inferred
+Rajasthan,Udaipur,2021,FTV,3.967,21.5,36.0,Clear Sky,1.4,3431.818181818182,44.0,1.6363636363636365,inferred
+Rajasthan,Ajmer,2022,DTV,1083.282,25.96,28.0,Clear Sky,0.95,3040.0,25.0,1.2,inferred
+Rajasthan,Jaipur,2022,DTV,1083.282,24.62,50.0,Haze,1.54,4150.0,70.0,1.7714285714285714,inferred
+Rajasthan,Jodhpur,2022,DTV,1083.282,27.47,30.0,Clear Sky,1.3,2521.7391304347825,23.0,1.0434782608695652,inferred
+Rajasthan,Mount Abu,2022,DTV,1083.282,26.83,32.0,Clear Sky,0.41,2653.846153846154,13.0,1.3076923076923077,inferred
+Rajasthan,Pushkar,2022,DTV,1083.282,26.34,28.0,Clear Sky,0.84,3250.0,12.0,1.75,inferred
+Rajasthan,Udaipur,2022,DTV,1083.282,21.5,36.0,Clear Sky,1.4,3431.818181818182,44.0,1.6363636363636365,inferred
+Rajasthan,Ajmer,2022,FTV,0.348,25.96,28.0,Clear Sky,0.95,3040.0,25.0,1.2,inferred
+Rajasthan,Jaipur,2022,FTV,0.348,24.62,50.0,Haze,1.54,4150.0,70.0,1.7714285714285714,inferred
+Rajasthan,Jodhpur,2022,FTV,0.348,27.47,30.0,Clear Sky,1.3,2521.7391304347825,23.0,1.0434782608695652,inferred
+Rajasthan,Mount Abu,2022,FTV,0.348,26.83,32.0,Clear Sky,0.41,2653.846153846154,13.0,1.3076923076923077,inferred
+Rajasthan,Pushkar,2022,FTV,0.348,26.34,28.0,Clear Sky,0.84,3250.0,12.0,1.75,inferred
+Rajasthan,Udaipur,2022,FTV,0.348,21.5,36.0,Clear Sky,1.4,3431.818181818182,44.0,1.6363636363636365,inferred
+Sikkim,Gangtok,2021,DTV,5.117,23.02,60.0,Clear Sky,2.39,2674.4186046511627,43.0,1.0,inferred
+Sikkim,Gangtok,2021,FTV,0.686,23.02,60.0,Clear Sky,2.39,2674.4186046511627,43.0,1.0,inferred
+Sikkim,Gangtok,2022,DTV,16.256,23.02,60.0,Clear Sky,2.39,2674.4186046511627,43.0,1.0,inferred
+Sikkim,Gangtok,2022,FTV,0.115,23.02,60.0,Clear Sky,2.39,2674.4186046511627,43.0,1.0,inferred
+Tamil Nadu,Chennai,2021,DTV,1153.367,28.89,87.0,Mist,3.09,3796.5116279069766,86.0,1.627906976744186,inferred
+Tamil Nadu,Coimbatore,2021,DTV,1153.367,25.88,83.0,Mist,1.03,2543.478260869565,23.0,1.0869565217391304,inferred
+Tamil Nadu,Kodaikanal,2021,DTV,1153.367,13.65,88.0,Overcast Clouds,0.68,2608.695652173913,23.0,1.0869565217391304,inferred
+Tamil Nadu,Madurai,2021,DTV,1153.367,30.01,74.0,Mist,4.63,2727.2727272727275,11.0,1.6363636363636365,inferred
+Tamil Nadu,Ooty,2021,DTV,1153.367,16.37,80.0,Overcast Clouds,1.48,2638.8888888888887,36.0,1.1388888888888888,inferred
+Tamil Nadu,Chennai,2021,FTV,4.071,28.89,87.0,Mist,3.09,3796.5116279069766,86.0,1.627906976744186,inferred
+Tamil Nadu,Coimbatore,2021,FTV,4.071,25.88,83.0,Mist,1.03,2543.478260869565,23.0,1.0869565217391304,inferred
+Tamil Nadu,Kodaikanal,2021,FTV,4.071,13.65,88.0,Overcast Clouds,0.68,2608.695652173913,23.0,1.0869565217391304,inferred
+Tamil Nadu,Madurai,2021,FTV,4.071,30.01,74.0,Mist,4.63,2727.2727272727275,11.0,1.6363636363636365,inferred
+Tamil Nadu,Ooty,2021,FTV,4.071,16.37,80.0,Overcast Clouds,1.48,2638.8888888888887,36.0,1.1388888888888888,inferred
+Tamil Nadu,Chennai,2022,DTV,2185.848,28.89,87.0,Mist,3.09,3796.5116279069766,86.0,1.627906976744186,inferred
+Tamil Nadu,Coimbatore,2022,DTV,2185.848,25.88,83.0,Mist,1.03,2543.478260869565,23.0,1.0869565217391304,inferred
+Tamil Nadu,Kodaikanal,2022,DTV,2185.848,13.65,88.0,Overcast Clouds,0.68,2608.695652173913,23.0,1.0869565217391304,inferred
+Tamil Nadu,Madurai,2022,DTV,2185.848,30.01,74.0,Mist,4.63,2727.2727272727275,11.0,1.6363636363636365,inferred
+Tamil Nadu,Ooty,2022,DTV,2185.848,16.37,80.0,Overcast Clouds,1.48,2638.8888888888887,36.0,1.1388888888888888,inferred
+Tamil Nadu,Chennai,2022,FTV,0.576,28.89,87.0,Mist,3.09,3796.5116279069766,86.0,1.627906976744186,inferred
+Tamil Nadu,Coimbatore,2022,FTV,0.576,25.88,83.0,Mist,1.03,2543.478260869565,23.0,1.0869565217391304,inferred
+Tamil Nadu,Kodaikanal,2022,FTV,0.576,13.65,88.0,Overcast Clouds,0.68,2608.695652173913,23.0,1.0869565217391304,inferred
+Tamil Nadu,Madurai,2022,FTV,0.576,30.01,74.0,Mist,4.63,2727.2727272727275,11.0,1.6363636363636365,inferred
+Tamil Nadu,Ooty,2022,FTV,0.576,16.37,80.0,Overcast Clouds,1.48,2638.8888888888887,36.0,1.1388888888888888,inferred
+Telangana,Hyderabad,2021,DTV,320.006,24.23,83.0,Mist,3.6,,,,
+Telangana,Hyderabad,2021,FTV,0.684,24.23,83.0,Mist,3.6,,,,
+Telangana,Hyderabad,2022,DTV,607.484,24.23,83.0,Mist,3.6,,,,
+Telangana,Hyderabad,2022,FTV,0.059,24.23,83.0,Mist,3.6,,,,
+Tripura,,2021,DTV,1.778,,,,,,,,
+Tripura,,2021,FTV,0.085,,,,,,,,
+Tripura,,2022,DTV,2.356,,,,,,,,
+Tripura,,2022,FTV,0.0,,,,,,,,
+UT of Dadra & Nagar Haveli and Daman & Diu,,2021,DTV,6.612,,,,,,,,
+UT of Dadra & Nagar Haveli and Daman & Diu,,2021,FTV,0.018,,,,,,,,
+UT of Dadra & Nagar Haveli and Daman & Diu,,2022,DTV,7.996,,,,,,,,
+UT of Dadra & Nagar Haveli and Daman & Diu,,2022,FTV,0.002,,,,,,,,
+Uttar Pradesh,Agra,2021,DTV,1097.084,27.4,40.0,Clear Sky,0.95,3625.0,40.0,2.0,inferred
+Uttar Pradesh,Agra,2021,FTV,6.49,27.4,40.0,Clear Sky,0.95,3625.0,40.0,2.0,inferred
+Uttar Pradesh,Agra,2022,DTV,3179.136,27.4,40.0,Clear Sky,0.95,3625.0,40.0,2.0,inferred
+Uttar Pradesh,Agra,2022,FTV,0.447,27.4,40.0,Clear Sky,0.95,3625.0,40.0,2.0,inferred
+Uttarakhand,Dehradun,2021,DTV,194.345,23.36,67.0,Clear Sky,1.38,3763.157894736842,19.0,1.8421052631578947,inferred
+Uttarakhand,Haridwar,2021,DTV,194.345,23.8,67.0,Clear Sky,0.76,2700.0,20.0,1.1,inferred
+Uttarakhand,Mussoorie,2021,DTV,194.345,14.91,69.0,Clear Sky,1.6,2833.3333333333335,18.0,1.5,inferred
+Uttarakhand,Nainital,2021,DTV,194.345,12.08,72.0,Clear Sky,1.63,2931.818181818182,22.0,1.1363636363636365,inferred
+Uttarakhand,Rishikesh,2021,DTV,194.345,25.5,65.0,Clear Sky,0.91,3203.703703703704,27.0,1.1481481481481481,inferred
+Uttarakhand,Dehradun,2021,FTV,0.616,23.36,67.0,Clear Sky,1.38,3763.157894736842,19.0,1.8421052631578947,inferred
+Uttarakhand,Haridwar,2021,FTV,0.616,23.8,67.0,Clear Sky,0.76,2700.0,20.0,1.1,inferred
+Uttarakhand,Mussoorie,2021,FTV,0.616,14.91,69.0,Clear Sky,1.6,2833.3333333333335,18.0,1.5,inferred
+Uttarakhand,Nainital,2021,FTV,0.616,12.08,72.0,Clear Sky,1.63,2931.818181818182,22.0,1.1363636363636365,inferred
+Uttarakhand,Rishikesh,2021,FTV,0.616,25.5,65.0,Clear Sky,0.91,3203.703703703704,27.0,1.1481481481481481,inferred
+Uttarakhand,Dehradun,2022,DTV,546.426,23.36,67.0,Clear Sky,1.38,3763.157894736842,19.0,1.8421052631578947,inferred
+Uttarakhand,Haridwar,2022,DTV,546.426,23.8,67.0,Clear Sky,0.76,2700.0,20.0,1.1,inferred
+Uttarakhand,Mussoorie,2022,DTV,546.426,14.91,69.0,Clear Sky,1.6,2833.3333333333335,18.0,1.5,inferred
+Uttarakhand,Nainital,2022,DTV,546.426,12.08,72.0,Clear Sky,1.63,2931.818181818182,22.0,1.1363636363636365,inferred
+Uttarakhand,Rishikesh,2022,DTV,546.426,25.5,65.0,Clear Sky,0.91,3203.703703703704,27.0,1.1481481481481481,inferred
+Uttarakhand,Dehradun,2022,FTV,0.085,23.36,67.0,Clear Sky,1.38,3763.157894736842,19.0,1.8421052631578947,inferred
+Uttarakhand,Haridwar,2022,FTV,0.085,23.8,67.0,Clear Sky,0.76,2700.0,20.0,1.1,inferred
+Uttarakhand,Mussoorie,2022,FTV,0.085,14.91,69.0,Clear Sky,1.6,2833.3333333333335,18.0,1.5,inferred
+Uttarakhand,Nainital,2022,FTV,0.085,12.08,72.0,Clear Sky,1.63,2931.818181818182,22.0,1.1363636363636365,inferred
+Uttarakhand,Rishikesh,2022,FTV,0.085,25.5,65.0,Clear Sky,0.91,3203.703703703704,27.0,1.1481481481481481,inferred
+West Bengal,Darjeeling,2021,DTV,243.26,20.33,48.0,Clear Sky,1.82,3075.0,20.0,1.15,inferred
+West Bengal,Kolkata,2021,DTV,243.26,28.97,65.0,Haze,5.14,3385.4166666666665,48.0,1.625,inferred
+West Bengal,Darjeeling,2021,FTV,10.37,20.33,48.0,Clear Sky,1.82,3075.0,20.0,1.15,inferred
+West Bengal,Kolkata,2021,FTV,10.37,28.97,65.0,Haze,5.14,3385.4166666666665,48.0,1.625,inferred
+West Bengal,Darjeeling,2022,DTV,845.422,20.33,48.0,Clear Sky,1.82,3075.0,20.0,1.15,inferred
+West Bengal,Kolkata,2022,DTV,845.422,28.97,65.0,Haze,5.14,3385.4166666666665,48.0,1.625,inferred
+West Bengal,Darjeeling,2022,FTV,0.348,20.33,48.0,Clear Sky,1.82,3075.0,20.0,1.15,inferred
+West Bengal,Kolkata,2022,FTV,0.348,28.97,65.0,Haze,5.14,3385.4166666666665,48.0,1.625,inferred
